@@ -1,0 +1,5 @@
+Fundraising
+
+Accounting
+
+Maintaining Connections
