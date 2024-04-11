@@ -1,4 +1,4 @@
-Team Beginnings
+[Team Beginnings](https://github.com/TAMSFormers5212/TAMSformers-Database/wiki/Team-Beginnings)
 
 Running an FRC team
 
