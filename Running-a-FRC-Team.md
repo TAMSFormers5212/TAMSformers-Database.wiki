@@ -6,7 +6,8 @@ The following can be completed out of order, but make sure to keep track of dead
 
 > a. Make sure to get as much fundraising for this as possible. (FiT grants, Gene Haas Foundation, etc)
 
-> b. Parents who work at certain companies can get direct first credits for registration. (Corning+, Ford*, etc)
+> b. Parents who work at certain companies can get direct first credits for registration. (Corning, Ford*, etc) `RIP Lockheed Martin grant`
+
 
 3. Select your team events (which two district events you want to go to)
 
