@@ -2,19 +2,31 @@ The Makerspace became the new home of the TAMSformers in 2022 after we got kicke
 
 Over the years, we have collected a wide array of tools, trinkets, and hardware that we now use in the Makerspace for Robotics and the greater TAMS community to use. 
 
+*** should just make each section its own page + electrical tools
+
 # Hand Tools
 
 ## Screwdrivers
 
+### Phillips Head
+
+### Flat Head
+
+### Torx / Star Heads
+
 ## Hex Keys / Allen Wrenches
+
+### SAE
+
+### Metric
 
 ## Wrenches
 
-- Combination Wrenches
+### Combination Wrenches
 
-- Socket Wrenches
+### Socket Wrenches
 
-- Adjustable Wrenches
+### Adjustable Wrenches
 
 ## Pliers
 
