@@ -5,34 +5,13 @@ Over the years, we have collected a wide array of tools, trinkets, and hardware 
 *** should just make each section its own page + electrical tools
 
 
+# [Hand Tools](https://github.com/TAMSFormers5212/TAMSformers-Database/wiki/Hand-Tools)
+
+---
+
+# [Power Tools](https://github.com/TAMSFormers5212/TAMSformers-Database/wiki/Power-Tools)
 
 
+---
 
-
-# Power Tools 
-
-## Drills
-
-## Impact Drivers
-
-## Sawzall
-
-## Jigsaw
-
-## Circular Saw
-
-## Dremel
-
-
-
-# Table Tools
-
-## Drill Press
-
-## Miter Saw
-
-## Bandsaw
-
-## Belt Sander
-
-## Arbor Press
+# [Table Tools](https://github.com/TAMSFormers5212/TAMSformers-Database/wiki/Table-Tools)
