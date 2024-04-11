@@ -1,6 +1,6 @@
 [Team Beginnings](https://github.com/TAMSFormers5212/TAMSformers-Database/wiki/Team-Beginnings)
 
-Running an FRC team
+[Running a FRC team](https://github.com/TAMSFormers5212/TAMSformers-Database/wiki/Running-a-FRC-Team)
 
 Makerspace Tools
 
