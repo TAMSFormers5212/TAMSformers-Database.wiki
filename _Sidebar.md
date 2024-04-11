@@ -14,3 +14,6 @@ Software Framework and Guidelines
 
 Electrical Standards
 
+Outreach
+
+Traditions
