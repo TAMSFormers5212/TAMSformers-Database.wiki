@@ -2,3 +2,53 @@ The Makerspace became the new home of the TAMSformers in 2022 after we got kicke
 
 Over the years, we have collected a wide array of tools, trinkets, and hardware that we now use in the Makerspace for Robotics and the greater TAMS community to use. 
 
+# Hand Tools
+
+## Screwdrivers
+
+## Hex Keys / Allen Wrenches
+
+## Wrenches
+
+- Combination Wrenches
+
+- Socket Wrenches
+
+- Adjustable Wrenches
+
+## Pliers
+
+## Scissors / Snips
+
+## Rivet Gun
+
+
+
+
+# Power Tools 
+
+## Drills
+
+## Impact Drivers
+
+## Sawzall
+
+## Jigsaw
+
+## Circular Saw
+
+## Dremel
+
+
+
+# Table Tools
+
+## Drill Press
+
+## Miter Saw
+
+## Bandsaw
+
+## Belt Sander
+
+## Arbor Press
