@@ -4,7 +4,7 @@ The following can be completed out of order, but make sure to keep track of dead
 
 2. Pay the registration fee of $6000 
 
-> a. Make sure to get as much fundraising for this as possible. (FiT grants, Gene Haas Foundation, etc)
+> a. Make sure to get as much fundraising for this as possible. [Grants](https://github.com/TAMSFormers5212/TAMSformers-Database/wiki/Grants) 
 
 > b. Parents who work at certain companies can get direct first credits for registration. (Corning, Ford*, etc) `RIP Lockheed Martin grant`
 
