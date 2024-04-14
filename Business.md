@@ -12,6 +12,7 @@
 
 ## 
 
-Accounting
+Accounting and Logisitics
+## [Purchasing](https://github.com/TAMSFormers5212/TAMSformers-Database/wiki/Purchasing)
 
 Maintaining Connections
