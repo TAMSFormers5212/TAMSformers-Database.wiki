@@ -8,4 +8,4 @@
 
 [Roborio Wiring](https://github.com/TAMSFormers5212/TAMSformers-Database/wiki/Roborio-Wiring)
 
-[Electronics Organization](Electronics-Organization.md)
+[Electronics Organization](Electronics-Organization)
