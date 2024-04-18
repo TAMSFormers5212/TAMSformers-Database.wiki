@@ -2,11 +2,17 @@
 
 ## Raw Stock
 
-### [Hex Shaft](0.5-in.-Hex-Shaft)
+### [Hex Shaft](Hex-Shaft-Prices)
 
-### [Rectangular Tubing](Rectangular-Tubing)
+### [Rectangular Tubing](Rectangular-Tubing-Prices)
 
 ## COTS products
+
+### [REV](../Experience//REV.md)
+
+### [WCP](WCP)
+
+### [AndyMark](AndyMark)
 
 ### Gearboxes
 
