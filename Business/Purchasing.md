@@ -8,7 +8,7 @@
 
 ## COTS products
 
-### [REV](REV.md)
+### [REV](REV)
 
 ### [WCP](WCP)
 
