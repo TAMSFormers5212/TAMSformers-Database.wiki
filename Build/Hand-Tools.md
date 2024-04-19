@@ -26,4 +26,22 @@
 
 ## Scissors / Snips
 
-## Rivet Gun
+## Rivet Guns
+
+## Mallet 
+
+## Hammers
+
+## Chisels
+
+## Files
+
+## Clamps
+
+## Misc
+
+### PCV Pipe Cutter
+
+### Bolt Cutter
+
+### 
