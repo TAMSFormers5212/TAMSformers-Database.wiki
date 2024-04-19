@@ -1,16 +1,8 @@
 # FRC Programming Introduction
 
-### Why do we use C++?
-
-FRC robots are controlled using a reconfigurable robotics controller called the Roborio. You can think of it like a fancy Arduino, and similarly to an Arduino, the Roborio is limited in terms of its processing power and memory. As a result, it is beneficial to write code that compiles and executes quickly and efficiently. Java, despite being widely used in FRC due to its ease of use and speed to learn, is not a overly efficient language. C++, in contrast, is designed for efficient code execution as a lower level language than Java and has compilers which further optimize code during compilation. 
-
-It's also what UNT teaches, so that's probably the main reason. 
-
----
-
 ## Getting Started
 
-#### Follow these steps to install the main tools you will need to program a FRC robot. 
+Programming in FRC is both one of the most important parts of elevating a team's performance and also one of the most overlooked as a place for potential improvement. As a result, it is incredibly important to not only get programming done well, but also fast and effectively. 
 
 The standard programming library for FRC is WPILIB. WPILIB is an open source project originally started at Worchester Polytechnic Institute and has since been expanded upon greatly by various members of the FRC community. 
 
@@ -32,11 +24,16 @@ There are a couple more that we either might use or are thinking of using.
 
 ---
 
+### Why do we use C++?
+
+FRC robots are controlled using a reconfigurable robotics controller called the Roborio. You can think of it like a fancy Arduino, and similarly to an Arduino, the Roborio is limited in terms of its processing power and memory. As a result, it is beneficial to write code that compiles and executes quickly and efficiently. Java, despite being widely used in FRC due to its ease of use and speed to learn, is not a overly efficient language. C++, in contrast, is designed for efficient code execution as a lower level language than Java and has compilers which further optimize code during compilation. 
+
+It's also what UNT teaches, so that's the main reason. 
 
 
 ### Further Reading:
 
-[Software Tools]
+[1771's C++ Crash Course](https://github.com/team1771/crash-course/wiki)
 
 
 
