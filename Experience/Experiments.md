@@ -6,6 +6,8 @@ steel bellypan
 hex shaft spacers
 tapped hex shaft ends
 fastenerless polycarb mounting
+Kevlar Rope for climbing
+PolyCord also for climbing ty 4639 and nepo
 
 2024 offseason
 
