@@ -8,6 +8,8 @@ The TAMSformers Database is meant to record and document our team's specific kno
 
 [Lynk Library of Knowledge]
 
+[That other rookie teams website]
+
 [Project Busephalus]
 
 [NASA RAS]

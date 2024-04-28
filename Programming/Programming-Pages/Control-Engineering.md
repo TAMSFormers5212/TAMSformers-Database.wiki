@@ -12,6 +12,8 @@ Open Loop control is the most simple way of controlling motors. It called open l
 
 Closed Loop, being the opposite of open loop, adds an element of feedback to the system to improve accuracy. 
 
+[insert images for these]
+
 ## PID
 
 PID controllers are the most used system for controlling motors with feedback. A PID controller computes an output using the error between the given setpoint and the motor's current state. How the controller calculates the output is based on the constants given for P, I, and D. 

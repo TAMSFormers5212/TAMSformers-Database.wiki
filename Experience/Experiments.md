@@ -1,15 +1,30 @@
-2024
+# 2023 Offseason
 
-Splinexl
-maxplanetary
-steel bellypan
-hex shaft spacers
-tapped hex shaft ends
-fastenerless polycarb mounting
+# 2024 - Crescendo
 
-2024 offseason
+### Splinexl
 
-shelf
+### Maxplanetary gearboxes
 
-things i want to try: 
-https://www.printables.com/model/334900-4272-spark-max-mount
+### PDH
+
+### CNC machining
+
+### Waterjet
+
+### steel bellypan
+
+### hex shaft spacers
+
+### tapped hex shaft ends
+
+### fastenerless polycarb mounting
+
+### magnets 
+
+# 2024 Offseason
+
+### Makerspace remodel
+
+### shelf
+- magnet holder
