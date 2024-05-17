@@ -2,46 +2,20 @@ WIP
 
 # Robot Code Framework
 
-Robots are hard to control, and that's why we need to break the robot down into parts that can be controlled at a time. These are Subsystems: an arm, elevator, intake, drivetrain, or any other system of parts which operates together. They are controlled using Commands which tell the Subsystems what to do and allow for more advanced logic, particularly when using multiple subsystems. This is how they are designed to work, but oftentimes we find that just composing commands on the fly and doing most of the logic within a superstructure class is easier and more efficient than making entire commands for simple motor functions. 
 
-## Subsystems
+## Command Based Framework
 
-### .h File
-
-### .cpp File
-
-## Commands
-
-### .h File
-
-### .cpp File
-
-## Triggers
-
-Apparently triggers are the better way to do things comapred to commands. We haven't used them, but the logic is described [here]<- insert CD link
+The robot has tons of moving parts and requires thousands of lines of code, and that's why we need to break the robot down into parts that can be controlled one at a time. These are Subsystems: an arm, elevator, intake, drivetrain, or any other system of parts which operates together. They are controlled using Commands which tell the Subsystems what to do and allow for more advanced logic, particularly when using multiple subsystems. This is how they are designed to work, but oftentimes we find that just composing commands on the fly and doing most of the logic within a superstructure class is easier and more efficient than making entire commands for simple one line functions. 
 
 ## State Machines
 
-As the robot code gets more complicated, mistakes can occur, it's important to keep track of each part of the robot. This is often done using state machines. These create clear states with defined transitions between states. 
+Most robots are defined using a set of states. You'll learn about these in CSCE 2100, and the concept here is same. Each state defines where everything should be and what needs to be known, and there are conditions that need to be fufilled to move to another state. 
+
+A basic example (and what we normally end up with) is a system where the subsystem will do one thing continuously based on which button was pressed. Our arm in 2024 operated on this logic. It would just go to a position defined in code based on which button was pressed. 
+
+More advanced logic would include analyzing sensor information like beam breaks to tell where a game piece is to automatically move to another state without human input. You can also run multiple things in one state. We had a button that run the arm, shooter, and drivetrain to aim at the speaker in 2024. The limelight data was used to calculate a rotational drive, arm angle, and shooter rpm. 
 
 
-## Autonomous
-
-### Creating Autos
-
-### Sendable Chooser
-
-Offseason project
-
-## Odometry
-
-### Running Odometry
-
-### Utilizing Odometry Data
-
-## Vision
-
-[link to vision page]
 
 # Coding Guidelines and Best Practices
 

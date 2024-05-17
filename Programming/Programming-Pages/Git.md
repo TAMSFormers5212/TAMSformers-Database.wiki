@@ -10,6 +10,15 @@ The FRC Docs have an explanation for Git version control and how to get started.
 
 It is recommended that everyone create their own github account if they have not already. The programming captain can then invite everyone to join that year's group. 
 
+
+## VSCode source control
+
+Typically, when you open the project in vscode, if it was downloaded from github, a source control tab will be available. Once you sign in, this allows you to use git commands and source control through the vscode gui. 
+
+It will show you all the changes you have made. Once you are ready to push the changes to the repository, you will need to stage them. Then, you will need to write a commit message. If you do not, the process will just stall and you'll have to close and reopen vscode. Then, you can sync changes to push those to the branch you are working on. 
+
+It is a good idea to pull any changes that have been made by someone else or on a different device before you try to push your new changes. Otherwise, a merge conflict will occur resulting in more actions to resolve. 
+
 ### Extra Reading
 
 There are already lots of resources for using Git and Github already on the internet. You can check those out for general info on using Git. 
@@ -48,7 +57,11 @@ Branches allow multiple avenues of development. Generally, you'll want to make a
 
 ### Amend?
 
-### Rebase
+Lets you edit commit messages and group commits together and reduce commit blarf. 
+
+### Rebase and Merge
+
+Whenever you want to combine two branches together, there may be merge conflicts that occur. You can resolve this by rebasing, updating one and then the other, or merging, selecting which code stays in each conflict. 
 
 
 

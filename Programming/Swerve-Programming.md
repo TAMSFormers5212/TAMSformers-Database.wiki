@@ -211,11 +211,11 @@ So far, we've done swerve in 2023 and 2024, learning a lot everytime we built an
 
 [2023]
 
-> First attempt at swerve. Coded by Dhruv
+> First attempt at swerve. 
 
 [2023 Offseason]
 
-> Started as an offseason practice project by Tony. Ended up as a doomed attempt at rewriting the 2023 code for NTX. The gyro ended up broken and the absolute encoders not implemented correctly, so the wheels have to be reset before starting the robot and the drive is robot-centric. Big thanks to the 6800 mentor who spent almost an entire day helping us fix it. 
+> Started as an offseason practice project. Ended up as a doomed attempt at rewriting the 2023 code for NTX. The gyro ended up broken and the absolute encoders not implemented correctly, so the wheels have to be reset before starting the robot and the drive is robot-centric. Big thanks to the 6800 mentor who spent almost an entire day helping us fix it. 
 
 [2024]
 

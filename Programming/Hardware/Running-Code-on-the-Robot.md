@@ -8,6 +8,8 @@ WPILib comes with a couple ways to simulate the robot. [The base simulation syst
 
 [AdvantageScope](https://github.com/Mechanical-Advantage/AdvantageScope) is a logging software and is now included when installing WPILib ([guide](https://docs.wpilib.org/en/stable/docs/software/dashboards/advantagescope.html)). This can be used in conjunction with [AdvantageKit](https://github.com/Mechanical-Advantage/AdvantageKit?tab=readme-ov-file) to simulate robot code or replay those logs. 
 
+* Note: You need to code the simulation first. 
+
 
 # Connecting to the robot
 
@@ -42,5 +44,5 @@ Practice mode is useful if you want to prepare for competition. It goes through 
 
 ## [Test](https://docs.wpilib.org/en/stable/docs/software/basic-programming/using-test-mode.html)
 
-Test mode runs the test code. It has to be coded separately unlike the other modes. 
+Test mode runs a test code. It has to be coded separately unlike the other modes. You can run a startup or systems check with this mode. 
 

@@ -10,7 +10,7 @@ C++ Units in WPILib are broken up into two categories. Unit Types and Container 
 
 Units types describe the unit as a whole. They are not meant to measure specific values (Ex. inches, meters, seconds, radians, etc). Instead, they are used to state what units are being used. These are used when constructing classes that will need to use those units such as feedforwards, trapezoidal profiles, and more. 
 
-> armFeedForward, the only one we've used so far, automatically works in radians
+> ##### armFeedForward, the only one we've used so far, automatically works in radians
 
 ## Container Types
 

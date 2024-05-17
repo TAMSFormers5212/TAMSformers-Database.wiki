@@ -1,34 +1,16 @@
-# Getting Started
-
-### Why do we use C++?
-
-Java is by far the most popular language in FRC with Python recently overtaking C++, so why do we still use it?
-
-FRC robots are controlled using a reconfigurable robotics controller called the Roborio. You can think of it like a fancy Arduino, and similarly to an Arduino, the Roborio is limited in terms of its processing power and memory. As a result, it is beneficial to write code that compiles and executes quickly and efficiently. Java, despite being widely used in FRC due to its ease of use and speed to learn, is not a overly efficient language. C++, in contrast, is designed for efficient code execution as a lower level language than Java and has compilers which further optimize code during compilation. 
-
-It's also what UNT teaches, so that's the main reason.
-
-## Learning C++
-
-[1771's C++ Crash Course](https://github.com/team1771/crash-course/wiki)
-
-[W3Schools](https://www.w3schools.com/cpp/)
-
-[CPlusPlus](https://cplusplus.com/doc/tutorial/)
-
-[Tutorial's Point](https://www.tutorialspoint.com/cplusplus/index.htm)
-
-Being super good or knowledgable about C++ isn't entirely nessecary to get started in FRC programming. If you have prior Java experience, especially if in FRC, you can transfer those skills pretty quickly. 
-
-You will also learn C++ in class, but this will likely take the first semester to get to a level in which you are comfortable coding entire projects. 
+# Getting Started with Programming
 
 ## Hardware requirements
 
 WPILib and VSCode can work on both Windows and MacOS with some Linux support. It is suggested to have a computer with at least the [recommended specs](https://code.visualstudio.com/docs/supporting/requirements#:~:text=VS%20Code%20is%20lightweight%20and,1%20GB%20of%20RAM) for VSCode. 
 
-Addtionally, some applications we might use such as [Balena Etcher](https://etcher.balena.io), [Path Planner](https://pathplanner.dev/gui-getting-started.html#install-pathplanner), 
+The [NI FRC game tools](insert link) only work on Windows. 
 
-# Installing Software
+[Balena Etcher](https://etcher.balena.io) and [Path Planner](https://pathplanner.dev/gui-getting-started.html#install-pathplanner) are available on both Windows and MacOS. 
+
+
+
+## Installing Software
 
 ### WPILib
 
@@ -52,14 +34,14 @@ There are a couple more that we either might use or are thinking of using.
 [Playing With Fusion](https://www.playingwithfusion.com/docview.php?docid=1205)
 [Redux Robotics](https://docs.reduxrobotics.com/reduxlib)
 
----
+
 
  
 
-### Further Reading:
+## Further Reading:
 
 
+---
 
 
-
-## Next: [Beginner Programming](Beginner-Programming)
+# Next: [Beginner Programming](Beginner-Programming)
