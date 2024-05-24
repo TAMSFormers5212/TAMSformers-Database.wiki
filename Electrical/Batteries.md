@@ -1,6 +1,6 @@
 # Battery Assembly
 
-[Andymark How Do I](some youtube link)
+[Andymark How Do I](https://www.youtube.com/watch?v=rbli7fgFqqw&ab_channel=AndyMarkInc.)
 
 
 Batteries are connected to the breaker and PDH through an SB50 Anderson connector. This connector is usually purchased from andymark precrimped. 
@@ -29,6 +29,13 @@ If you notice that a battery is losing voltage faster than normal, that battery 
 
 Sealed Lead Acid batteries like the ones we use in FRC will degrade over time. They can also fail due to a variety of things like cracking the seal and releasing gases. They should ideally be stored at room temperature if possible and kept plugged in to drip charge. These two factors are the main things when a battery degrades over time. 
 
+## Safety
+
+# DO NOT HOLD BATTERIES BY THEIR CABLE
+
+Batteries should idealy be carried by both hands and handled gently. They are very heavy so carrying them by their cables can damage the cables and the connectors leading to failure during compeititon and may lead to the cables falling off. Dropped batteries are a hazard to bodies, feet, and chemical reactions. Batteries may start leaking acid if the casing becomes cracked. This is more likely to happen after dropping a battery on the ground. 
+
+Leaked battery acid is acidic, so a base like baking soda can neutralize it. It is important to stay calm in the event of a chemical spill, wiping off the acid and washing it with soap and water are likely to be enough to prevent any bodily harm from acid. 
 
 
 

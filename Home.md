@@ -6,6 +6,9 @@ This serves as a wiki for the storage and maintenance of our organizational know
 
 ![TAMSformers Logo](https://github.com/TAMSFormers5212/TAMSformers-Database/blob/main/images/tamsformers-greenblackvector.png)
 
+<iframe width="560" height="315" src="https://www.youtube.com/watch?v=VZ1Q6YZvm3k&ab_channel=TAMSformersRobotics" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+
 [Programming](Programming)
 
 [Mechanical](Build)
